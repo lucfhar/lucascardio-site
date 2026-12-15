@@ -1,0 +1,19 @@
+# Cloudflare Pages — redirecionamentos permanentes (301)
+# Páginas duplicadas -> versão canônica
+/Medicos/pele-cardiovascular.html          /Pacientes/pele-cardiovascular       301
+/Medicos/pele-cardiovascular               /Pacientes/pele-cardiovascular       301
+/Medicos/portal-medicos-otimizado.html     /portal-medicos                      301
+/Medicos/portal-medicos-otimizado          /portal-medicos                      301
+# URLs antigas/erradas que já foram declaradas em canonicals, og:url ou JSON-LD
+/medicos.html                              /portal-medicos                      301
+/medicos                                   /portal-medicos                      301
+/pacientes.html                            /portal-pacientes                    301
+/pacientes                                 /portal-pacientes                    301
+/manual_hemodinamica.html                  /Manual/manual_hemodinamica          301
+/manual_hemodinamica                       /Manual/manual_hemodinamica          301
+/mbe_cardiologia.html                      /Medicos/mbe_cardiologia             301
+/analise-artigo-cientifico.html            /Medicos/analise-artigo-cientifico   301
+/pele-cardiovascular.html                  /Pacientes/pele-cardiovascular       301
+/calculadora-risco-cardiovascular          /Medicos/calculadora-risco-cv        301
+/Medicos/calculadora-risco-cv/             /Medicos/calculadora-risco-cv        301
+/Medicos/Medicos/diagnostico-isquemia.html /Medicos/diagnostico-isquemia        301

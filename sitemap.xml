@@ -1,365 +1,239 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- ═══════════════════════════════════════════════════════════
-       PÁGINA PRINCIPAL
-       Canonical: lucascardio.com.br (sem www)
-       Gerado em: 2026-03-31
-       ═══════════════════════════════════════════════════════════ -->
   <url>
     <loc>https://lucascardio.com.br/</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.00</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA PACIENTES — Procedimentos & Exames
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/Pacientes/pacientes-exames.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
+    <lastmod>2026-09-23</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/cateinfo/cateterismo-info.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/portal-medicos</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/faq/hemodinamica-faq.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/portal-pacientes</loc>
+    <lastmod>2026-09-23</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/periodicolucas.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA PACIENTES — Condições Cardiológicas
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/Pacientes/condicoes-cardiologicas.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/calculadorachoque/hemodynamic_choque</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/sinais-alarme-cardiologico.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/catedireito/catedireitolucas</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/diabetes-doenca-cardiovascular.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA PACIENTES — Medicamentos
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/Pacientes/guia-medicamentos-cardiologicos.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/cateinfo/cateterismo-info</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/medicamentos-otc-cardio.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA PACIENTES — Estilo de Vida
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/Pacientes/atividade-fisica-cardiovascular.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/faq/hemodinamica-faq</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/dieta-cardiovascular.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Manual/manual_hemodinamica</loc>
+    <lastmod>2026-09-20</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/drogas-risco-cardiovascular.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Manual/manual_hemodinamica2</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/obesidade-sindrome-metabolica.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/analise-artigo-cientifico</loc>
+    <lastmod>2026-03-17</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/eaa-risco-cardiovascular.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/balao-intra-aortico</loc>
+    <lastmod>2026-03-18</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/cafe-coracao.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA PACIENTES — Coração & Outros Sistemas
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/Pacientes/autoimune_cardiovascular.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/bifurcacao-coronariana</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/humor-cardiovascular.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/bifurcacao-stent</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/figado-coracao.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/calculadora-risco-cv</loc>
+    <lastmod>2026-09-22</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/pele-cardiovascular.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/calculadora_drogas_vasoativas</loc>
+    <lastmod>2026-09-20</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Pacientes/pulmo-cardio.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/calculadora_intubacao</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <!-- ADICIONADO: 2026-03-31 -->
-    <loc>https://lucascardio.com.br/Pacientes/doenca-renal-coracao.html</loc>
+    <loc>https://lucascardio.com.br/Medicos/cateterismo-cardiaco-guia-medico</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/curvas_pressao</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/dapt-pos-pci-sca</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/diagnostico-iam-exame-racional</loc>
+    <lastmod>2026-03-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/diagnostico-isquemia</loc>
+    <lastmod>2026-03-22</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/ecg-interpretacao</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/ecg-sca</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/fisio-coronariana</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/heart_team_calculator</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/intravascular-imaging-atlas</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/mbe_cardiologia</loc>
+    <lastmod>2026-03-17</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Medicos/microcirculacao-invasiva</loc>
     <lastmod>2026-03-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA MÉDICOS — Calculadoras & Scores
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/catedireito/catedireitolucas.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/calculadorachoque/hemodynamic_choque.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/nnt-cardiologia</loc>
+    <lastmod>2026-03-18</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/calculadora-risco-cv.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/paramedicos</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/dapt-pos-pci-sca.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/probabilidade-pre-teste-dor-toracica</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/calculadora_intubacao.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <loc>https://lucascardio.com.br/Medicos/sos_hemodinamica</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/diagnostico-iam-exame-racional.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://lucascardio.com.br/Medicos/balao-intra-aortico.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <!-- ADICIONADO: 2026-03-31 -->
-    <loc>https://lucascardio.com.br/Medicos/syntax-score.html</loc>
+    <loc>https://lucascardio.com.br/Medicos/syntax-score</loc>
     <lastmod>2026-03-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA MÉDICOS — Intervenção Coronária
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/Medicos/heart_team_calculator.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/bifurcacao-stent.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
+    <loc>https://lucascardio.com.br/Medicos/tavi-guia-completo</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/bifurcacao-coronariana.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/trials-estruturais</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/intravascular-imaging-atlas.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/valvopatia-tricuspide-percutanea</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/fisio-coronariana.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/valvopatia_mitral_percutanea</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/probabilidade-pre-teste-dor-toracica.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Medicos/vasorreatividade-cateterismo</loc>
+    <lastmod>2026-09-20</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/sos_hemodinamica.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Pacientes/atividade-fisica-cardiovascular</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/cateterismo-cardiaco-guia-medico.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Pacientes/autoimune_cardiovascular</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/curvas_pressao.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <loc>https://lucascardio.com.br/Pacientes/cafe-coracao</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <!-- ADICIONADO: 2026-03-31 -->
-    <loc>https://lucascardio.com.br/Medicos/microcirculacao-invasiva.html</loc>
+    <loc>https://lucascardio.com.br/Pacientes/condicoes-cardiologicas</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Pacientes/diabetes-doenca-cardiovascular</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Pacientes/dieta-cardiovascular</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Pacientes/doenca-renal-coracao</loc>
     <lastmod>2026-03-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA MÉDICOS — ECG
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/Medicos/ecg-interpretacao.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/ecg-sca.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA MÉDICOS — Cardiologia Estrutural
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/Medicos/tavi-guia-completo.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Pacientes/drogas-risco-cardiovascular</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/valvopatia_mitral_percutanea.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Pacientes/eaa-risco-cardiovascular</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/valvopatia-tricuspide-percutanea.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <!-- ═══════════════════════════════════════════════════════════
-       SEÇÃO PARA MÉDICOS — Educação & Referência
-       ═══════════════════════════════════════════════════════════ -->
-  <url>
-    <loc>https://lucascardio.com.br/Medicos/paramedicos.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
+    <loc>https://lucascardio.com.br/Pacientes/figado-coracao</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Manual/manual_hemodinamica.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Pacientes/guia-medicamentos-cardiologicos</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/quiz/index.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Pacientes/humor-cardiovascular</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/analise-artigo-cientifico.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <loc>https://lucascardio.com.br/Pacientes/medicamentos-otc-cardio</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/mbe_cardiologia.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <loc>https://lucascardio.com.br/Pacientes/obesidade-sindrome-metabolica</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/nnt-cardiologia.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
+    <loc>https://lucascardio.com.br/Pacientes/pacientes-exames</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
   <url>
-    <loc>https://lucascardio.com.br/Medicos/diagnostico-isquemia.html</loc>
-    <lastmod>2026-03-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://lucascardio.com.br/Pacientes/pele-cardiovascular</loc>
+    <lastmod>2026-03-16</lastmod>
   </url>
-
+  <url>
+    <loc>https://lucascardio.com.br/Pacientes/periodicolucas</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Pacientes/pulmo-cardio</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/Pacientes/sinais-alarme-cardiologico</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/quiz/banco_sbhci</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
+  <url>
+    <loc>https://lucascardio.com.br/quiz/</loc>
+    <lastmod>2026-03-16</lastmod>
+  </url>
 </urlset>
